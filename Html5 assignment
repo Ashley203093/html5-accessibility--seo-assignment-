@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Metadata -->
+  <title>Learn HTML5, Accessibility & SEO Basics</title>
+  <meta name="description" content="A beginner-friendly guide to building semantic HTML5 pages with accessibility and SEO best practices.">
+  <meta name="keywords" content="HTML5, Accessibility, SEO, Semantic HTML, Web Design Basics">
+  <meta name="author" content="Your Name">
+
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header>
+    <h1>HTML5, Accessibility & SEO Basics</h1>
+    <p>A simple example of semantic, accessible, and search-friendly web design.</p>
+  </header>
+
+  <!-- Navigation Landmark -->
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#accessibility">Accessibility</a></li>
+      <li><a href="#seo">SEO Basics</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Introduction Section -->
+    <section id="introduction">
+      <h2>Introduction</h2>
+      <p>
+        This page demonstrates how to use modern HTML5 semantic elements to create a clean 
+        structure that is both accessible to users and optimized for search engines.
+      </p>
+    </section>
+
+    <!-- Accessibility Section -->
+    <section id="accessibility">
+      <h2>Accessibility Best Practices</h2>
+      <article>
+        <h3>Why Accessibility Matters</h3>
+        <p>
+          Accessibility ensures that websites are usable by everyone, including people with 
+          disabilities. By using semantic HTML and ARIA attributes where necessary, we improve 
+          navigation for screen readers and other assistive technologies.
+        </p>
+      </article>
+
+      <article>
+        <h3>Examples of Accessibility Features</h3>
+        <ul>
+          <li>Using <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> for landmarks.</li>
+          <li>Providing descriptive <code>alt</code> text for images.</li>
+          <li>Organizing headings in a logical hierarchy.</li>
+          <li>Adding <code>aria-label</code> for navigation and interactive elements when needed.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- SEO Section -->
+    <section id="seo">
+      <h2>SEO Basics</h2>
+      <article>
+        <h3>On-Page SEO Essentials</h3>
+        <p>
+          Search engines rely on clean code and structured content. Using semantic elements helps 
+          crawlers understand your page. Additionally, clear headings and descriptive metadata 
+          improve discoverability.
+        </p>
+      </article>
+
+      <article>
+        <h3>SEO Best Practices Used Here</h3>
+        <ul>
+          <li>Meaningful page title and meta description.</li>
+          <li>Proper use of heading tags (<code>&lt;h1&gt;</code> through <code>&lt;h3&gt;</code>).</li>
+          <li>Logical sectioning with semantic elements.</li>
+          <li>Keyword-rich but natural content.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Conclusion -->
+    <section id="conclusion">
+      <h2>Conclusion</h2>
+      <p>
+        By combining semantic HTML5, accessibility best practices, and basic SEO strategies, 
+        developers can create web pages that are user-friendly, inclusive, and search engine optimized.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Name. Built with HTML5 for accessibility and SEO learning.</p>
+  </footer>
+
+</body>
+</html>
